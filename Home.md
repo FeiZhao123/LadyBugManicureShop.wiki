@@ -6,4 +6,4 @@ Our manicure shop will provide you with professional advice to help everyone who
 
 # Any Problem?
 
-If you find some bugs or have advice,please contact us:wlwdhhh@126.com
+If you find some bugs or have advice,please contact us:PaulaLynneEwBt@yahoo.com
